@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Centers the .quiz-box both horizontally and vertically on the screen */
+body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, sans-serif;
+}
+
+/* Your 500x500 bordered container */
+.quiz-box {
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: 500px;
+    padding: 20px; /* keeps the icon & text off the border edge */
+    border-radius: 20px;
+}
+
+/* Lines up the back icon and title neatly side by side */
+.quiz-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    justify-content: center;
+    margin: 10px;
+    padding-right: 27px; 
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 40px;
+}
+
+.quiz-container h1{
+   display: flex;
+   justify-content: center;
+}
+

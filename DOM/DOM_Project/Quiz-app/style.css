@@ -120,14 +120,28 @@ body {
     margin-left: 40px;
 }
 
-.quiz-start{
-    border: 1px solid rgba(148, 163, 184, 0.25);  
+.quiz-start {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
     border-radius: 14px;
-    display: inline;
-    text-align: center;
     background-color: #c7d2fe;
-    color: black;
+    color: #0f172a;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
 }
+
+.quiz-start:hover {
+    background-color: #a5b4fc;
+}
+
+
 
 @media (max-width: 480px) {
     .quiz-box {

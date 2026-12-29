@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz Challenge</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <main class="quiz-box">
         <header class="quiz-header">
             <button type="button" class="back-btn" aria-label="Go back">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="15 18 9 12 15 6"></polyline>
                 </svg>
             </button>
@@ -20,7 +23,8 @@
 
         <section class="quiz-container">
             <h1>Master JavaScript</h1>
-            <p>Test your knowledge of DOM selection, event listeners, arrow functions, localStorage, and modern array methods before the clock hits zero.</p>
+            <p>Test your knowledge of DOM selection, event listeners, arrow functions, localStorage, and modern array
+                methods before the clock hits zero.</p>
         </section>
 
         <section class="quiz-section" aria-label="Quiz overview">
@@ -43,11 +47,17 @@
             <h4>0 pts</h4>
         </section>
 
-        <section class="quiz-start">
-            <h4>Start Quiz </h4>
-        </section>
+        <button type="button" id="start-btn" class="quiz-start">
+            <span>Start Quiz</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+        </button>
     </main>
 
     <script src="script.js"></script>
 </body>
+
 </html>

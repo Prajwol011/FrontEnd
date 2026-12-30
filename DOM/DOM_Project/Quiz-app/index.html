@@ -10,51 +10,72 @@
 
 <body>
     <main class="quiz-box">
-        <header class="quiz-header">
-            <button type="button" class="back-btn" aria-label="Go back">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+        <!-- SCREEN 1: Start Screen -->
+        <div id="start-screen">
+            <header class="quiz-header">
+                <button type="button" class="back-btn" aria-label="Go back">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <span class="quiz-badge">Quiz Challenge</span>
+                <span class="header-spacer" aria-hidden="true"></span>
+            </header>
+
+            <section class="quiz-container">
+                <h1>Master JavaScript</h1>
+                <p>Test your knowledge of DOM selection, event listeners, arrow functions, localStorage, and modern array
+                    methods before the clock hits zero.</p>
+            </section>
+
+            <section class="quiz-section" aria-label="Quiz overview">
+                <div class="stat-card">
+                    <p>Questions</p>
+                    <h4>10</h4>
+                </div>
+                <div class="stat-card">
+                    <p>Per Question</p>
+                    <h4>15s</h4>
+                </div>
+                <div class="stat-card">
+                    <p>Feedback</p>
+                    <h4>Instant</h4>
+                </div>
+            </section>
+
+            <section class="quiz-points">
+                <p>Best Score</p>
+                <h4><span id="best-score">0</span> pts</h4>
+            </section>
+
+            <button type="button" id="start-btn" class="quiz-start">
+                <span>Start Quiz</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="15 18 9 12 15 6"></polyline>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
             </button>
-            <span class="quiz-badge">Quiz Challenge</span>
-            <span class="header-spacer" aria-hidden="true"></span>
-        </header>
+        </div>
 
-        <section class="quiz-container">
-            <h1>Master JavaScript</h1>
-            <p>Test your knowledge of DOM selection, event listeners, arrow functions, localStorage, and modern array
-                methods before the clock hits zero.</p>
+        <!-- SCREEN 2: Quiz Screen (hidden until Start Quiz is clicked) -->
+        <section id="quiz-screen" class="hidden" aria-label="Active quiz">
+            <header class="quiz-header">
+                <button type="button" id="back-to-start-btn" class="back-btn" aria-label="Back to start">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <span class="quiz-badge">Question <span id="q-index">1</span> / 10</span>
+                <span id="timer">15s</span>
+            </header>
+
+            <h2 id="question-text">Question text goes here...</h2>
+            <div id="options-list"></div>
+            <button type="button" id="next-btn" class="quiz-start" disabled>Next Question</button>
         </section>
-
-        <section class="quiz-section" aria-label="Quiz overview">
-            <div class="stat-card">
-                <p>Questions</p>
-                <h4>10</h4>
-            </div>
-            <div class="stat-card">
-                <p>Per Question</p>
-                <h4>15s</h4>
-            </div>
-            <div class="stat-card">
-                <p>Feedback</p>
-                <h4>Instant</h4>
-            </div>
-        </section>
-
-        <section class="quiz-points">
-            <p>Best Score</p>
-            <h4>0 pts</h4>
-        </section>
-
-        <button type="button" id="start-btn" class="quiz-start">
-            <span>Start Quiz</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-        </button>
     </main>
 
     <script src="script.js"></script>
